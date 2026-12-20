@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neighborhood Snow Shoveling</title>
+<meta name="claude:search" content="Landing page for a local neighborhood snow shoveling service. Shows prices for driveways and walkways, a seasonal contract option, and a button to text or email for a quote. Winter look with a road-sign style and a snow depth ruler.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f8fb; --ink:#14243a; --muted:#4a5c72; --line:#c3d5e4; --accent:#e8590c; --accent-ink:#fff; --band:#dcebf5;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1a28; --ink:#eaf2f9; --muted:#9db1c6; --line:#2a3d54; --accent:#ff7a2e; --accent-ink:#1a0d03; --band:#16263a; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#0f1a28; --ink:#eaf2f9; --muted:#9db1c6; --line:#2a3d54; --accent:#ff7a2e; --accent-ink:#1a0d03; --band:#16263a; color-scheme:dark;}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;margin:0;letter-spacing:.01em}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 0 64px;position:relative}
+.ruler{position:absolute;left:20px;top:0;bottom:0;width:30px;border-right:3px solid var(--ink);
+  background:repeating-linear-gradient(to bottom,var(--ink) 0 2px,transparent 2px 28px) right/16px 100% no-repeat,
+  repeating-linear-gradient(to bottom,var(--ink) 0 2px,transparent 2px 112px) right/28px 100% no-repeat}
+header{padding:56px 0 48px;position:relative}
+h1{font-size:clamp(46px,11vw,92px);max-width:11ch}
+.lead{max-width:34em;color:var(--muted);margin:20px 0 28px;font-size:20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border:3px solid var(--ink);font:800 20px "Barlow Condensed",sans-serif;text-decoration:none;color:var(--ink);letter-spacing:.03em}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:hover{transform:translateY(-2px)}
+section{padding:40px 0;border-top:3px solid var(--ink)}
+h2{font-size:clamp(34px,7vw,48px);margin-bottom:20px}
+.band{background:var(--band)}
+.prices{list-style:none;margin:0;padding:0}
+.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.prices b{font:800 28px "Barlow Condensed",sans-serif;white-space:nowrap}
+.prices span{color:var(--muted);display:block;font-size:16px}
+.how{padding:0;margin:0;list-style:none;display:grid;gap:14px}
+.how li{padding-left:18px;border-left:6px solid var(--accent)}
+.how strong{font:800 24px "Barlow Condensed",sans-serif;display:block}
+footer{padding:28px 0 48px;color:var(--muted);font-size:15px;border-top:3px solid var(--ink)}
+.scene{display:block;width:100%;height:auto;border:3px solid var(--ink);margin-top:36px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba figure{margin:0}
+.ba svg{width:100%;height:auto;display:block;border:3px solid var(--ink)}
+.ba figcaption{font:800 22px 'Barlow Condensed',sans-serif;margin-top:6px}
+body,h1,h2,h3,.btn,.prices b,.how strong,.ba figcaption{font-family:Nunito,system-ui,sans-serif}
+h1{font-size:clamp(36px,9vw,60px);line-height:1.1;letter-spacing:0;max-width:15ch}
+h2{font-size:clamp(28px,6vw,38px);line-height:1.15}
+.lead{font-size:19px}
+.btn{border-radius:999px;font-size:18px;font-weight:800;letter-spacing:0;padding:14px 26px}
+.prices b{font-size:24px}.how strong{font-size:20px}.ba figcaption{font-size:20px}
+.scene,.ba svg{border-radius:16px}
+:root{--bg:#faf3e8;--ink:#2b2118;--muted:#6b5a4a;--line:#e2d3bf;--band:#f1e4d0}
+@media (prefers-color-scheme:dark){:root:not([data-theme='light']){--bg:#1d1610;--ink:#f6ead9;--muted:#c2ae98;--line:#3d3025;--band:#2a1f16;--accent:#ff8a3d}}
+:root[data-theme='dark']{--bg:#1d1610;--ink:#f6ead9;--muted:#c2ae98;--line:#3d3025;--band:#2a1f16;--accent:#ff8a3d}
+.nice{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.nice li{padding-left:28px;position:relative}
+.nice li::before{content:'';position:absolute;left:0;top:.5em;width:13px;height:13px;border-radius:50%;background:var(--accent)}
+.fall{animation:fall 9s linear infinite}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(20px)}}
+@media (prefers-reduced-motion:reduce){.fall{animation:none}}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="ruler" aria-hidden="true"></div>
+  <header>
+    <h1>Hi neighbor, need a hand with the snow?</h1>
+    <p class="lead">I’m a neighbor who shovels walkways, front steps, and driveways by hand. I come once the snow stops. On weekdays I can get to you after 3:30&ndash;4 p.m.</p>
+    <div class="btns">
+      <a class="btn main" href="sms:+19074142346?&body=Hi!%20I%27d%20like%20a%20shoveling%20quote.%20My%20address%20is%3A%20">Text me</a>
+      <a class="btn" href="tel:+19074142346">Call me</a>
+      <a class="btn" href="mailto:you@example.com?subject=Shoveling%20quote">Email me</a>
+    </div>
+    <svg class='scene' viewBox='0 0 800 320' role='img' aria-label='A snowy house with a shoveled walkway and a neighbor shoveling'>
+<defs>
+<linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7fa9cb'/><stop offset='1' stop-color='#e3eff7'/></linearGradient>
+<linearGradient id='snow' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#d3e2ee'/></linearGradient>
+<linearGradient id='wall' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a85e48'/><stop offset='1' stop-color='#78402f'/></linearGradient>
+<linearGradient id='roof' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4b5c72'/><stop offset='1' stop-color='#2e3c4e'/></linearGradient>
+<linearGradient id='glow' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff2c2'/><stop offset='1' stop-color='#f4b556'/></linearGradient>
+<linearGradient id='path' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#74818e'/><stop offset='1' stop-color='#9ba7b3'/></linearGradient>
+<radialGradient id='vig' cx='.5' cy='.5' r='.75'><stop offset='.6' stop-color='#14243a' stop-opacity='0'/><stop offset='1' stop-color='#14243a' stop-opacity='.3'/></radialGradient>
+<filter id='grain'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/><feColorMatrix values='0 0 0 0 .7 0 0 0 0 .82 0 0 0 0 .93 0 0 0 .25 0'/></filter>
+<filter id='blur'><feGaussianBlur stdDeviation='4'/></filter>
+<pattern id='clap' width='8' height='8' patternUnits='userSpaceOnUse'><rect y='6.5' width='8' height='1.5' fill='#000' opacity='.2'/></pattern>
+<g id='pine'><polygon points='0,0 14,34 -14,34' fill='#3f5f59'/><polygon points='0,14 19,54 -19,54' fill='#4a6c65'/><polygon points='0,12 7,24 -7,24' fill='#f1f8fc'/><polygon points='0,30 10,42 -10,42' fill='#e8f2f8' opacity='.9'/></g>
+</defs>
+<rect width='800' height='320' fill='url(#sky)'/>
+<circle cx='640' cy='70' r='70' fill='#fff' opacity='.35' filter='url(#blur)'/>
+<use href='#pine' transform='translate(30,150) scale(1.20)'/><use href='#pine' transform='translate(95,160) scale(1.00)'/><use href='#pine' transform='translate(170,152) scale(1.30)'/><use href='#pine' transform='translate(250,162) scale(0.95)'/><use href='#pine' transform='translate(330,156) scale(1.15)'/><use href='#pine' transform='translate(405,160) scale(1.00)'/><use href='#pine' transform='translate(740,146) scale(1.30)'/><use href='#pine' transform='translate(790,158) scale(1.10)'/>
+<rect y='188' width='800' height='34' fill='#fff' opacity='.4' filter='url(#blur)'/>
+<path d='M0 212 Q200 196 400 208 T800 204 V320 H0Z' fill='url(#snow)'/>
+<path d='M0 212 Q200 196 400 208 T800 204 V320 H0Z' filter='url(#grain)'/>
+<ellipse cx='110' cy='236' rx='150' ry='20' fill='#c6d9e8' opacity='.7'/><ellipse cx='110' cy='230' rx='130' ry='12' fill='#fff' opacity='.8'/>
+<ellipse cx='745' cy='240' rx='120' ry='18' fill='#c6d9e8' opacity='.7'/><ellipse cx='745' cy='234' rx='100' ry='10' fill='#fff' opacity='.8'/>
+<ellipse cx='590' cy='246' rx='150' ry='9' fill='#14243a' opacity='.28' filter='url(#blur)'/>
+<rect x='470' y='112' width='240' height='130' fill='url(#wall)'/><rect x='470' y='112' width='240' height='130' fill='url(#clap)'/>
+<rect x='470' y='234' width='240' height='8' fill='#5b5f66'/>
+<polygon points='450,116 590,40 730,116' fill='url(#roof)'/>
+<rect x='650' y='46' width='22' height='40' fill='#6d3b2e'/><rect x='646' y='42' width='30' height='8' rx='3' fill='#f3f9fd'/>
+<path d='M446 118 Q520 78 590 36 Q660 78 734 118 Q722 106 700 108 Q640 68 590 52 Q540 68 480 108 Q458 106 446 118Z' fill='url(#snow)'/>
+<g><rect x='484' y='146' width='62' height='48' fill='#e9eef2'/><rect x='489' y='151' width='52' height='38' fill='url(#glow)'/><path d='M515 151V189M489 170H541' stroke='#e9eef2' stroke-width='3'/><ellipse cx='515' cy='195' rx='36' ry='4' fill='#fff'/></g>
+<g><rect x='634' y='146' width='62' height='48' fill='#e9eef2'/><rect x='639' y='151' width='52' height='38' fill='url(#glow)'/><path d='M665 151V189M639 170H691' stroke='#e9eef2' stroke-width='3'/><ellipse cx='665' cy='195' rx='36' ry='4' fill='#fff'/></g>
+<rect x='566' y='170' width='48' height='72' fill='#e8590c'/><rect x='572' y='178' width='15' height='24' fill='#c9480a'/><rect x='593' y='178' width='15' height='24' fill='#c9480a'/><rect x='572' y='208' width='36' height='28' fill='#c9480a'/><circle cx='607' cy='214' r='2.5' fill='#f1d27a'/>
+<circle cx='590' cy='162' r='10' fill='none' stroke='#2f6b4a' stroke-width='4'/><circle cx='590' cy='152' r='3' fill='#c0262d'/>
+<rect x='556' y='242' width='68' height='9' fill='#eef5fa'/><rect x='549' y='251' width='82' height='9' fill='#dce8f1'/>
+<polygon points='552,260 628,260 540,320 280,320' fill='url(#path)'/><polygon points='552,260 628,260 540,320 280,320' filter='url(#grain)' opacity='.6'/>
+<path d='M560 266L380 316M585 266L470 316M604 266L520 316' stroke='#5f6c79' stroke-width='1.2' opacity='.5'/>
+<polygon points='548,254 552,260 280,320 236,322 250,306' fill='url(#snow)' stroke='#b4c9dc' stroke-width='1.5'/>
+<polygon points='632,256 628,260 540,320 604,322 660,300 646,262' fill='url(#snow)' stroke='#b4c9dc' stroke-width='1.5'/>
+<ellipse cx='440' cy='306' rx='26' ry='5' fill='#14243a' opacity='.35' filter='url(#blur)'/>
+<g transform='translate(440,232)'>
+<rect x='-9' y='46' width='8' height='22' fill='#1d2c42'/><rect x='1' y='46' width='8' height='22' fill='#1d2c42'/><rect x='-11' y='66' width='11' height='7' rx='2' fill='#12161c'/><rect x='1' y='66' width='11' height='7' rx='2' fill='#12161c'/>
+<rect x='-12' y='10' width='24' height='40' rx='7' fill='#2b6a8f'/><rect x='-12' y='10' width='24' height='40' rx='7' fill='#000' opacity='.12'/><rect x='-10' y='8' width='20' height='7' rx='3' fill='#e8590c'/>
+<line x1='4' y1='24' x2='30' y2='40' stroke='#2b6a8f' stroke-width='8' stroke-linecap='round'/>
+<line x1='14' y1='22' x2='52' y2='62' stroke='#8a6234' stroke-width='4' stroke-linecap='round'/>
+<polygon points='46,58 70,62 64,80 42,74' fill='#a9b6c2' stroke='#6e7b88' stroke-width='1.5'/>
+<circle cx='0' cy='-2' r='10' fill='#e8b998'/><path d='M-11 -3 A11 11 0 0 1 11 -3 Z' fill='#e8590c'/><rect x='-11' y='-4' width='22' height='5' rx='2' fill='#c94c0a'/><circle cx='0' cy='-14' r='3.5' fill='#fff'/>
+<g fill='#fff'><circle cx='74' cy='54' r='3'/><circle cx='80' cy='46' r='2'/><circle cx='68' cy='48' r='2.5'/></g>
+</g>
+<g class='fall' fill='#fff' opacity='.85'><circle cx='248' cy='283' r='2.0'/><circle cx='383' cy='247' r='3.5'/><circle cx='72' cy='11' r='3.0'/><circle cx='270' cy='287' r='2.0'/><circle cx='201' cy='245' r='3.5'/><circle cx='567' cy='248' r='3.0'/><circle cx='659' cy='82' r='2.0'/><circle cx='655' cy='82' r='3.5'/><circle cx='404' cy='12' r='1.5'/><circle cx='168' cy='26' r='2.5'/><circle cx='36' cy='142' r='3.0'/><circle cx='614' cy='203' r='3.0'/><circle cx='409' cy='300' r='3.0'/><circle cx='142' cy='192' r='1.5'/><circle cx='41' cy='74' r='3.0'/><circle cx='227' cy='137' r='3.0'/><circle cx='646' cy='159' r='3.0'/><circle cx='524' cy='202' r='3.5'/><circle cx='364' cy='278' r='3.5'/><circle cx='422' cy='123' r='2.5'/><circle cx='703' cy='19' r='2.5'/><circle cx='625' cy='88' r='2.5'/><circle cx='559' cy='297' r='3.5'/><circle cx='111' cy='113' r='3.5'/><circle cx='278' cy='150' r='1.5'/><circle cx='69' cy='251' r='3.0'/><circle cx='95' cy='181' r='1.5'/><circle cx='425' cy='82' r='1.5'/><circle cx='305' cy='223' r='3.0'/><circle cx='126' cy='27' r='3.5'/><circle cx='634' cy='28' r='3.0'/><circle cx='740' cy='174' r='3.5'/><circle cx='290' cy='263' r='2.0'/><circle cx='41' cy='163' r='1.5'/><circle cx='83' cy='60' r='3.5'/><circle cx='553' cy='21' r='2.0'/><circle cx='422' cy='154' r='3.5'/><circle cx='274' cy='84' r='1.5'/><circle cx='352' cy='165' r='2.5'/><circle cx='146' cy='198' r='3.0'/></g>
+<rect width='800' height='320' fill='url(#vig)'/>
+</svg>
+  </header>
+</div>
+<div class="wrap">
+  <section style="border-top:0;padding-bottom:12px">
+    <h2>Meet your neighbor</h2>
+    <p style="max-width:32em">I live right here in the neighborhood, so I know how nice it is to come home to a clear path on a snowy day. I shovel by hand, take my time, and leave everything tidy.</p>
+    <ul class="nice">
+      <li>Shoveled by hand, so no noisy machines at your door</li>
+      <li>Right in your neighborhood, so I&rsquo;m never far</li>
+      <li>Cash handed over with a smile</li>
+    </ul>
+  </section>
+</div>
+<div class="band">
+<div class="wrap">
+  <section style="border-top:0">
+    <h2>Prices</h2>
+    <ul class="prices">
+      <li><div>Walkway and steps<span>Front walk, steps, and the path to your door. Pay in cash.</span></div><b>$5</b></li>
+      <li><div>Driveway<span>Shoveled by hand. Pay in cash.</span></div><b>$25&ndash;40</b></li>
+    </ul>
+  </section>
+</div>
+</div>
+<div class="wrap">
+  <section style="border-top:0">
+    <h2>How it works</h2>
+    <ol class="how">
+      <li><strong>Text or email me your address</strong>I’ll confirm and tell you when I can come.</li>
+      <li><strong>I clear it after each storm</strong>Walkways, steps, and driveways, shoveled by hand.</li>
+      <li><strong>Pay when it’s done</strong>Cash only, handed to me in person when I’m done.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Before and after</h2>
+    <div class='ba'>
+      <figure>
+        <svg viewBox='0 0 300 200' role='img' aria-label='A front walkway buried in snow'><rect width='300' height='200' fill='url(#sky)'/><use href='#pine' transform='translate(30,70) scale(.8)'/><use href='#pine' transform='translate(70,78) scale(.65)'/><use href='#pine' transform='translate(255,72) scale(.85)'/><path d='M0 118 Q150 108 300 118 V200 H0Z' fill='url(#snow)'/><path d='M0 118 Q150 108 300 118 V200 H0Z' filter='url(#grain)'/><ellipse cx='156' cy='124' rx='62' ry='5' fill='#14243a' opacity='.28' filter='url(#blur)'/><rect x='100' y='62' width='112' height='62' fill='url(#wall)'/><rect x='100' y='62' width='112' height='62' fill='url(#clap)'/><polygon points='90,66 156,22 222,66' fill='url(#roof)'/><path d='M88 68 Q124 46 156 20 Q190 46 224 68 Q214 60 204 62 Q180 44 156 30 Q132 44 108 62 Q96 60 88 68Z' fill='url(#snow)'/><rect x='110' y='80' width='30' height='24' fill='#e9eef2'/><rect x='113' y='83' width='24' height='18' fill='url(#glow)'/><rect x='178' y='80' width='24' height='24' fill='#e9eef2'/><rect x='181' y='83' width='18' height='18' fill='url(#glow)'/><rect x='145' y='86' width='22' height='38' fill='#e8590c'/><rect x='142' y='122' width='28' height='4' fill='#eef5fa'/><ellipse cx='156' cy='150' rx='110' ry='30' fill='#c6d9e8'/><ellipse cx='156' cy='144' rx='100' ry='24' fill='url(#snow)'/><ellipse cx='156' cy='144' rx='100' ry='24' filter='url(#grain)' opacity='.5'/><line x1='250' y1='170' x2='262' y2='120' stroke='#8a6234' stroke-width='4' stroke-linecap='round'/><polygon points='246,172 264,176 258,190 242,186' fill='#a9b6c2' stroke='#6e7b88'/></svg>
+        <figcaption>Buried</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox='0 0 300 200' role='img' aria-label='The same walkway, shoveled clear'><rect width='300' height='200' fill='url(#sky)'/><use href='#pine' transform='translate(30,70) scale(.8)'/><use href='#pine' transform='translate(70,78) scale(.65)'/><use href='#pine' transform='translate(255,72) scale(.85)'/><path d='M0 118 Q150 108 300 118 V200 H0Z' fill='url(#snow)'/><path d='M0 118 Q150 108 300 118 V200 H0Z' filter='url(#grain)'/><ellipse cx='156' cy='124' rx='62' ry='5' fill='#14243a' opacity='.28' filter='url(#blur)'/><rect x='100' y='62' width='112' height='62' fill='url(#wall)'/><rect x='100' y='62' width='112' height='62' fill='url(#clap)'/><polygon points='90,66 156,22 222,66' fill='url(#roof)'/><path d='M88 68 Q124 46 156 20 Q190 46 224 68 Q214 60 204 62 Q180 44 156 30 Q132 44 108 62 Q96 60 88 68Z' fill='url(#snow)'/><rect x='110' y='80' width='30' height='24' fill='#e9eef2'/><rect x='113' y='83' width='24' height='18' fill='url(#glow)'/><rect x='178' y='80' width='24' height='24' fill='#e9eef2'/><rect x='181' y='83' width='18' height='18' fill='url(#glow)'/><rect x='145' y='86' width='22' height='38' fill='#e8590c'/><rect x='142' y='122' width='28' height='4' fill='#eef5fa'/><polygon points='146,124 168,124 238,200 70,200' fill='url(#path)'/><polygon points='146,124 168,124 238,200 70,200' filter='url(#grain)' opacity='.6'/><polygon points='142,122 146,124 70,200 30,200 80,150' fill='url(#snow)' stroke='#b4c9dc'/><polygon points='172,122 168,124 238,200 280,200 230,150' fill='url(#snow)' stroke='#b4c9dc'/></svg>
+        <figcaption>Cleared</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section>
+    <h2>Want a hand with the snow?</h2>
+    <p style="max-width:32em">Send me your address and I’ll let you know when I can come. No contracts, no hassle.</p>
+    <div class="btns" style="margin-top:20px"><a class="btn main" href="sms:+19074142346?&body=Hi!%20I%27d%20like%20a%20shoveling%20quote.%20My%20address%20is%3A%20">Text me</a> <a class="btn" href="tel:+19074142346">Call me</a></div>
+  </section>
+  <footer>Neighborhood Snow Shoveling · Serving the neighborhood · Cash only, handed over in person. Stay warm out there!</footer>
+</div>
+</body>
+</html>
